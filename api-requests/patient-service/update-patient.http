@@ -1,0 +1,12 @@
+### update patient
+PUT http://localhost:4004/api/patients/123e4567-e89b-12d3-a456-426614174000
+content-type: application/json
+
+{
+  "name": "Deepak10",
+  "email": "deepak10@gmail.com",
+  "address": "123 pune",
+  "dateOfBirth": "2000-11-11"
+}
+
+###

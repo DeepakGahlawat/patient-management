@@ -1,0 +1,12 @@
+### post request to create patient
+POST http://localhost:4000/patients
+content-type: application/json
+
+{
+  "name": "api-gatway 1",
+  "email": "gateway1@gmail.com",
+  "address": "123 pune",
+  "dateOfBirth": "2000-11-11",
+  "registeredDate": "2025-12-11"
+}
+###
